@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <title>Expert Freelancers — Professional Services</title>
+
+ <meta name="description" content="Expert Freelancers — Trusted, professional freelancers for design, video, marketing and more. Secure orders via Fiverr, LinkedIn or WhatsApp." />
+  <meta name="keywords" content="freelancer, freelance agency, logo design, thumbnail, video editor, hire freelancer, Fiverr, LinkedIn,thumbnail designer,content strategist,career consulting, logo designer,html bug fixes,how to,images,freelancer,fiverr,upwork,remote works company,free thumbnail designer,Bussiness strategist," />
+  <style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0px;
+  padding: 0px;
+}
+
+    /* Professional theme: navy blue, soft gray, accent cyan */
+    :root{
+      --bg:#f6f8fb;--card:#ffffff;--nav:#0b2545;--muted:#64748b;--accent:#06b6d4;--text:#0b1220
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;background: linear-gradient(135deg, #ffffff 0%, #e6f0ff 100%);
+    color:var(--text);-webkit-font-smoothing:antialiased}
+    a{color:inherit}
+    .container{max-width:1500px;margin:0 auto;padding:0px}
+
+    /* NAV */
+   /* General */
+header {
+  background: #0b0b0f;
+  padding: 10px 20px;
+  position: relative;
+  z-index: 100;
+}
+.brand {
+font-family: 'Poppins', sans-serif;
+color: #ffb703; /* koi aur color */
+font-size: 22px;
+  display: flex;
+  align-items: center;
+  gap: 15px; /* Space between logo and name */
+}
+
+.brand .logo {
+  width: 56px;
+  height: 56px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #111;
+  border: 2px solid rgba(255,255,255,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand .logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.brand {
+ 
+  font-size: 15px; /* Adjust size as needed */
+  color: #ffffff; /* White color */
+  font-weight: 700;
+  margin: 0;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.5); /* optional for premium look */
+}
+
+
+@media (max-width:768px){
+  .brand {
+    font-size: 16px;
+  }
+  .brand .logo {
+    width: 48px;
+    height: 48px;
+  }
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  padding: 6px 10px;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #ffb703;
+}
+
+.cta {
+  background: #ffb703;
+  color: #061014;
+  border-radius: 6px;
+}
+
+/* Hamburger Menu */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: white;
+  border-radius: 3px;
+  transition: 0.3s;
+}
+
+/* Responsive */
+@media (max-width:768px){
+  .nav-links {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background: #0b0b0f;
+    flex-direction: column;
+    width: 220px;
+    padding: 15px;
+    border-radius: 8px;
+    display: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+}
+
+
+
+  .hero {
+      background: linear-gradient(135deg, #0ea5e9, #1e3a8a);
+      text-align: center;
+      padding: 100px 20px;
+    }
+    .hero h1 {
+      font-size: 2.8rem;
+      animation: fadeText 10s infinite linear;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+    @keyframes fadeText {
+      0% {opacity: 0; transform: translateY(20px);} 10% {opacity: 1; transform: translateY(0);} 40% {opacity: 1;} 50% {opacity: 0; transform: translateY(-20px);} 100% {opacity: 0;}
+    }
+
+    .comment-ticker {
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      white-space: nowrap;
+      background: rgba(255,255,255,0.05);
+      padding: 15px 0;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    .comment-track {
+      display: inline-flex;
+      animation: scrollComments 90s linear infinite;
+      animation-delay: 0s;
+    }
+    .comment-ticker:hover .comment-track { animation-play-state: paused; }
+    @keyframes scrollComments { 0% {transform: translateX(0);} 100% {transform: translateX(-100%);} }
+    .comment { display: flex; align-items: center; margin-right: 50px; background: rgba(255,255,255,0.1); padding: 8px 15px; border-radius: 30px; font-size: 0.9rem; opacity: 0; transform: translateY(10px); animation: fadeInComment 1.5s ease forwards; }
+    @keyframes fadeInComment { to {opacity: 1; transform: translateY(0);} }
+    .comment img { width: 32px; height: 32px; border-radius: 50%; margin-right: 10px; }
+
+    .projects { max-width: 1200px; margin: 0 auto; padding: 60px 20px; }
+    .projects h2 { text-align: center; color: #38bdf8; margin-bottom: 40px; }
+    .category { margin-bottom: 60px; }
+    .category h3 { color: #a5f3fc; margin-bottom: 20px; }
+    .project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .project-card { background: rgba(255,255,255,0.05); border-radius: 12px; overflow: hidden; transition: 0.3s; }
+    .project-card:hover { transform: translateY(-8px); box-shadow: 0 10px 20px rgba(0,0,0,0.3); }
+    .project-card img { width: 100%; height: 180px; object-fit: cover; }
+    .project-info { padding: 15px; }
+    .project-info h3 { margin: 0 0 8px; font-size: 1.1rem; color: #fff; }
+    .project-info p { font-size: 0.9rem; opacity: 0.85; }
+    .country-tag { display: inline-block; margin-top: 10px; background: rgba(56,189,248,0.2); color: #38bdf8; padding: 5px 10px; border-radius: 20px; font-size: 0.85rem; }
+  .footer {
+  background: linear-gradient(135deg, #0b0b0f, #1a1a1f);
+  box-shadow: 0 -4px 10px rgba(0,0,0,0.3);
+  color: #ffffff;
+  padding: 40px 20px 20px 20px;
+  font-family: Inter, sans-serif;
+border-radius:8px;
+@media (max-width:768px){
+  .footer-container { flex-direction: column; gap: 20px; }
+}
+
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 160px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.footer-categories, .footer-about, .footer-socials {
+  flex: 1 1 250px;
+}
+
+.footer-categories h3, .footer-about h3, .footer-socials h3 {
+  margin-bottom: 12px;
+  font-size: 18px;
+  color: #ffb703; /* accent color */
+}
+
+.footer-categories ul, .footer-socials ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-categories ul li, .footer-socials ul li {
+  margin-bottom: 8px;
+}
+
+.footer-categories ul li a, .footer-socials ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-categories ul li a:hover, .footer-socials ul li a:hover {
+  color: #ffb703; /* hover accent */
+}
+
+.footer-about p {
+  color: #c0c0c0;
+  line-height: 1.6;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 14px;
+  color: #888888;
+}
+
+
+  </style>
+</head>
+<body>
+ <header>
+  <div class="container nav-container">
+    <div class="brand">
+      <div class="logo">
+        <img src="images/5.png" alt="logo">
+      </div>
+      <h1>Expert Freelancers</h1>
+    </div>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="privacy policy.html">Privacy Policy</a></li>
+        <li><a href="payment method.html">Payment Method</a></li>
+       
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </div>
+</header>
+
+
+
+       <section class="hero">
+    <h1>Welcome to Expert Freelancers — Global Portfolio</h1>
+    <p>Explore our creative and technical expertise across multiple domains</p>
+  </section>
+
+  <div class="comment-ticker">
+    <div class="comment-track" id="commentTrack"></div>
+  </div>
+
+  <section class="projects">
+    <h2>Our Global Work Showcase</h2>
+
+    <div class="category">
+      <h3>Graphics & Design</h3>
+      <div class="project-grid">
+        <div class="project-card"><img src="https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg"/><div class="project-info"><h3>Logo Design for Tech Brand</h3><p>Clean modern logo with blue tones and vector precision.</p><span class="country-tag">USA</span></div></div>
+        <div class="project-card"><img src="https://images.pexels.com/photos/4348404/pexels-photo-4348404.jpeg"/><div class="project-info"><h3>Restaurant Menu Design</h3><p>Elegant food menu layout for Italian restaurant.</p><span class="country-tag">Italy</span></div></div>
+        <div class="project-card"><img src="https://images.pexels.com/photos/326514/pexels-photo-326514.jpeg"/><div class="project-info"><h3>Business Card Template</h3><p>Professional business card mockup in Adobe Illustrator.</p><span class="country-tag">UK</span></div></div>
+        <div class="project-card"><img src="https://images.pexels.com/photos/2694434/pexels-photo-2694434.jpeg"/><div class="project-info"><h3>Brand Identity Kit</h3><p>Logo, letterhead, and envelope for finance startup.</p><span class="country-tag">Canada</span></div></div>
+        <div class="project-card"><img src="https://images.pexels.com/photos/196645/pexels-photo-196645.jpeg"/><div class="project-info"><h3>Poster Design</h3><p>Creative event poster designed for a music concert.</p><span class="country-tag">Australia</span></div></div>
+      </div>
+    </div>
+
+    <div class="category">
+      <h3>Programming & Tech</h3>
+      <div class="project-grid">
+        <div class="project-card"><img src="https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg"/><div class="project-info"><h3>Portfolio Website</h3><p>Responsive HTML/CSS/JS portfolio for a freelancer.</p><span class="country-tag">Pakistan</span></div></div>
+        <div class="project-card"><img src="https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg"/><div class="project-info"><h3>E-commerce Web App</h3><p>Full-stack MERN project for clothing brand.</p><span class="country-tag">India</span></div></div>
+        <div class="project-card"><img src="https://images.pexels.com/photos/3184633/pexels-photo-3184633.jpeg"/><div class="project-info"><h3>WordPress Plugin Development</h3><p>Custom plugin for SEO analytics.</p><span class="country-tag">Germany</span></div></div>
+        <div class="project-card"><img src="https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg"/><div class="project-info"><h3>Android App</h3><p>Flutter app for booking events and tickets.</p><span class="country-tag">Brazil</span></div></div>
+        <div class="project-card"><img src="https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg"/><div class="project-info"><h3>API Development</h3><p>RESTful API built with Node.js and Express.</p><span class="country-tag">USA</span></div></div>
+      </div>
+    </div>
+
+    <div class="category">
+      <h3>Writing & Translation</h3>
+      <div class="project-grid">
+        <div class="project-card"><img src="https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg"/><div class="project-info"><h3>SEO Blog Writing</h3><p>Well-optimized content for tech website.</p><span class="country-tag">USA</span></div></div>
+        <div class="project-card"><img src="https://images.pexels.com/photos/3747269/pexels-photo-3747269.jpeg"/><div class="project-info"><h3>Product Descriptions</h3><p>Catchy and keyword-friendly e-commerce descriptions.</p><span class="country-tag">UK</span></div></div>
+        <div class="project-card"><img src="https://images.pexels.com/photos/261662/pexels-photo-261662.jpeg"/><div class="project-info"><h3>Research Articles</h3><p>Detailed tech research papers for clients.</p><span class="country-tag">Singapore</span></div></div>
+        <div class="project-card"><img src="https://images.pexels.com/photos/3815585/pexels-photo-3815585.jpeg"/><div class="project-info"><h3>Website Copywriting</h3><p>Conversion-focused homepage content.</p><span class="country-tag">France</span></div></div>
+        <div class="project-card"><img src="https://images.pexels.com/photos/4458513/pexels-photo-4458513.jpeg"/><div class="project-info"><h3>Translation Work</h3><p>English to Spanish document translation.</p><span class="country-tag">Spain</span></div></div>
+      </div>
+    </div>
+
+    <div class="category">
+      <h3>Digital Marketing</h3>
+      <div class="project-grid">
+        <div class="project-card"><img src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg"/><div class="project-info"><h3>Social Media Campaign</h3><p>Targeted ad strategy for Instagram growth.</p><span class="country-tag">UAE</span></div></div>
+        <div class="project-card"><img src="https://images.pexels.com/photos/3861964/pexels-photo-3861964.jpeg"/><div class="project-info"><h3>Brand Awareness Ads</h3><p>Facebook and YouTube ad campaign.</p><span class="country-tag">Canada</span></div></div>
+        <div class="project-card"><img src="https://images.pexels.com/photos/3183171/pexels-photo-3183171.jpeg"/><div class="project-info"><h3>Email Marketing</h3><p>Automated newsletter funnel with analytics.</p><span class="country-tag">USA</span></div></div>
+        <div class="project-card"><img src="https://images.pexels.com/photos/3184631/pexels-photo-3184631.jpeg"/><div class="project-info"><h3>Google Ads Optimization</h3><p>Improved conversion rate for online store.</p><span class="country-tag">Germany</span></div></div>
+        <div class="project-card"><img src="https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg"/><div class="project-info"><h3>Content Strategy</h3><p>Full content calendar and SEO plan.</p><span class="country-tag">India</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const comments = ["Amazing work! Totally satisfied.","Highly professional team.","Great communication and fast delivery!","Love the design they made for us.","Outstanding experience from start to finish.","They exceeded expectations!","Truly experts at what they do.","Very responsive and reliable.","Excellent creativity and skill.","Our go-to freelancers!","They brought our vision to life.","5-star service every time.","Perfect delivery, on time!","Really happy with the project results.","Professional and talented team.","Super smooth collaboration.","Great work and attention to detail.","Affordable yet high-quality results.","Highly recommended!","Amazing concepts and creativity.","Fantastic experience overall!"];
+
+    const commentTrack = document.getElementById('commentTrack');
+
+    for (let i = 0; i < comments.length; i++) {
+      const div = document.createElement('div');
+      div.className = 'comment';
+      const img = document.createElement('img');
+      img.src = `https://randomuser.me/api/portraits/${Math.random() > 0.5 ? 'men' : 'women'}/${Math.floor(Math.random()*90)}.jpg`;
+      const text = document.createElement('span');
+      text.textContent = comments[i];
+      div.appendChild(img);
+      div.appendChild(text);
+      div.style.animationDelay = `${i * 0.1}s`;
+      commentTrack.appendChild(div);
+    }
+  </script>
+
+   <footer class="footer">
+  <div class="footer-container">
+    <!-- Left: Service Categories -->
+    <div class="footer-categories">
+      <h3>Our Services</h3>
+      <ul>
+        <li><a href="index.html">Graphics Designing</a></li>
+        <li><a href="index.html">Content Strategist</a></li>
+        <li><a href="index.html">Video Editing</a></li>
+        <li><a href="index.html">Career Consulting</a></li>
+<li><a href="index.html">Social Media Designing</a></li>
+<li><a href="index.html">Social Media Management</a></li>
+
+      </ul>
+    </div>
+
+    <!-- Center: About -->
+    <div class="footer-about">
+      <h3>About Expert Freelancers</h3>
+      <p>Delivering top-quality freelance services with secure orders and professional support to help you grow.</p>
+    </div>
+
+    <!-- Right: Social Media Links -->
+    <div class="footer-socials">
+      <h3>Follow Us</h3>
+      <ul>
+        <li><a href="www.linkedin.com/in/awais-abid-6832aa289">LinkedIn</a></li>
+        <li><a href="https://www.fiverr.com/seller_dashboard">Fiverr</a></li>
+        <li><a href="https://api.whatsapp.com/send?phone=923704597429&text=Hello,%20I%20want%20to%20place%20an%20order"target="_blank">WhatsApp</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Bottom Copyright -->
+  <div class="footer-bottom">
+    © <span id="year"></span> Expert Freelancers. All rights reserved.
+  </div>
+</footer>
+
+  </main>
+
+  <!-- Welcome popup (shows once per session) -->
+  <div id="welcomeModal" class="modal" style="display:none;">
+    <div class="box">
+      <h3 style="margin:0 0 8px">Welcome to Expert Freelancers</h3>
+      <p style="color:var(--muted);margin:0 0 12px">You're on a professional freelancers' website. We deliver secure, fast and top-quality services.</p>
+      <div style="display:flex;gap:8px;justify-content:center;margin-top:8px">
+        <a class="btn primary" href="index.html">Let's Start</a>
+        <a class="btn link" href="#" onclick="closeModal(event)">Close</a>
+      </div>
+    </div>
+  </div>
+
+
+
+</body>
+</html>
